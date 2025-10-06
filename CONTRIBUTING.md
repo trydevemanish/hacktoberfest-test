@@ -1,3 +1,9 @@
+#### Name: [Manish](https://github.com/trydevemanish)
+
+- Place: New Delhi, Delhi, India
+- Bio: A curious developer just getting hands dirty in tech.
+- GitHub: [Manish](https://github.com/trydevemanish)
+
 #### Name: [Kishan Garhwal](https://github.com/Kishan8548)
 
 - Place: Lucknow, Uttar Pradesh, India
